@@ -1,6 +1,7 @@
 "$schema" = "https://open-api.netlify.com/netlify.schema.json"
 
 [build]
+  base = "."
   command = "node build.js"
   publish = "dist"
   functions = "netlify/functions"
