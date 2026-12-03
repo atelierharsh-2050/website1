@@ -1,0 +1,92 @@
+[
+  {
+    "id": "work-1",
+    "serviceSlug": "shopify",
+    "title": "Custom editorial storefront & collection architecture",
+    "client": "Handloom Saree House",
+    "category": "Shopify Storefront",
+    "tag": "Fashion · Shopify 2.0",
+    "image": "",
+    "url": ""
+  },
+  {
+    "id": "work-2",
+    "serviceSlug": "shopify",
+    "title": "Mobile-first product pages & size-guide experience",
+    "client": "Minimalist Linen Label",
+    "category": "Theme Customisation",
+    "tag": "Apparel · D2C Launch",
+    "image": "",
+    "url": ""
+  },
+  {
+    "id": "work-3",
+    "serviceSlug": "shopify",
+    "title": "End-to-end Shopify build, checkout & launch",
+    "client": "Artisanal Leather Studio",
+    "category": "Full Store Setup",
+    "tag": "Accessories · Luxury",
+    "image": "",
+    "url": ""
+  },
+  {
+    "id": "work-4",
+    "serviceSlug": "maintenance",
+    "title": "Collection-page SEO & structured metadata overhaul",
+    "client": "Ethnic Wear Collective",
+    "category": "Search Optimisation",
+    "tag": "SEO · Organic Growth",
+    "image": "",
+    "url": ""
+  },
+  {
+    "id": "work-5",
+    "serviceSlug": "maintenance",
+    "title": "Abandoned-cart recovery & post-purchase sequences",
+    "client": "D2C Footwear Brand",
+    "category": "Email & Flows",
+    "tag": "Automations · Retention",
+    "image": "",
+    "url": ""
+  },
+  {
+    "id": "work-6",
+    "serviceSlug": "maintenance",
+    "title": "Seasonal campaign pages & Core Web Vitals cleanup",
+    "client": "Festive Drop Landing",
+    "category": "Store Maintenance",
+    "tag": "Campaigns · Speed",
+    "image": "",
+    "url": ""
+  },
+  {
+    "id": "work-7",
+    "serviceSlug": "meta-ads",
+    "title": "Pixel setup, static creatives & prospecting campaigns",
+    "client": "D2C Skincare Launch",
+    "category": "Full-Funnel Ads",
+    "tag": "Meta Ads · Acquisition",
+    "image": "",
+    "url": ""
+  },
+  {
+    "id": "work-8",
+    "serviceSlug": "meta-ads",
+    "title": "Creator-led video ads paired with dynamic retargeting",
+    "client": "Contemporary Menswear",
+    "category": "Creative & Scaling",
+    "tag": "UGC · Retargeting",
+    "image": "",
+    "url": ""
+  },
+  {
+    "id": "work-9",
+    "serviceSlug": "meta-ads",
+    "title": "Seasonal scaling & catalogue sales campaigns",
+    "client": "Handcrafted Jewellery",
+    "category": "Performance Marketing",
+    "tag": "ROAS · Festive",
+    "image": "",
+    "url": ""
+  }
+]

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Admin — Harsh Atelier</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/admin/admin.css">
+</head>
+<body>
+<header class="admin-header">
+  <div class="admin-brand">
+    <a href="/">Harsh Atelier<sup>®</sup></a>
+    <span class="badge">Admin</span>
+  </div>
+  <div class="admin-actions">
+    <a class="btn-sm btn-ghost" href="/" target="_blank">View Live Site ↗</a>
+    <button id="logout-btn" class="btn-sm btn-ghost hidden" type="button">Log out</button>
+  </div>
+</header>
+
+<main class="admin-main">
+  <section id="setup-view" class="panel hidden">
+    <p class="eyebrow">One-Time Setup Required</p>
+    <h1>Connect Admin to Netlify &amp; GitHub</h1>
+    <p class="muted">Add these two environment variables in your Netlify dashboard (<strong>Project configuration → Environment variables</strong>, scope: <strong>Functions</strong>) and redeploy:</p>
+    <div class="code-box">
+      <div><code>ADMIN_PASSWORD</code> — Your chosen password for logging into <code>/admin</code></div>
+      <div><code>GITHUB_TOKEN</code> — A GitHub Fine-Grained PAT for <code>atelierharsh-2050/website1</code> with <strong>Contents: Read &amp; write</strong></div>
+    </div>
+    <p class="muted" style="margin-top:16px;">Once saved and redeployed, refresh this page to sign in and edit blogs, services, and works.</p>
+  </section>
+
+  <section id="login-view" class="panel login-panel hidden">
+    <p class="eyebrow">Harsh Atelier CMS</p>
+    <h1>Sign in</h1>
+    <form id="login-form" class="stack">
+      <label class="field">
+        <span>Admin Password</span>
+        <input id="login-password" type="password" required autocomplete="current-password" placeholder="Enter ADMIN_PASSWORD">
+      </label>
+      <button class="btn-primary" type="submit">Sign in ↗</button>
+      <p id="login-error" class="error-msg hidden"></p>
+    </form>
+  </section>
+
+  <section id="dashboard-view" class="hidden">
+    <div class="tabs-bar">
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="posts" type="button">Blogs</button>
+        <button class="tab" data-tab="services" type="button">Services</button>
+        <button class="tab" data-tab="works" type="button">Works (Portfolio)</button>
+        <button class="tab" data-tab="site" type="button">Home &amp; About</button>
+      </div>
+      <div id="status-pill" class="status-pill">Ready</div>
+    </div>
+
+    <!-- BLOGS TAB -->
+    <div class="tab-panel" data-panel="posts">
+      <div class="panel-head">
+        <div>
+          <h2>Blog Posts</h2>
+          <p class="muted">Write, edit, publish or delete blog articles. Publishing commits directly to GitHub and rebuilds Netlify.</p>
+        </div>
+        <div class="btn-row">
+          <button id="new-post-btn" class="btn-sm" type="button">+ New Post</button>
+          <button id="save-posts-btn" class="btn-primary" type="button">Publish Blogs ↗</button>
+        </div>
+      </div>
+      <div id="posts-list" class="cards-stack"></div>
+    </div>
+
+    <!-- SERVICES TAB -->
+    <div class="tab-panel hidden" data-panel="services">
+      <div class="panel-head">
+        <div>
+          <h2>Services</h2>
+          <p class="muted">Edit existing services or add a new service page—the homepage and Menu drawer update automatically.</p>
+        </div>
+        <div class="btn-row">
+          <button id="new-service-btn" class="btn-sm" type="button">+ Add Service</button>
+          <button id="save-services-btn" class="btn-primary" type="button">Publish Services ↗</button>
+        </div>
+      </div>
+      <div id="services-list" class="cards-stack"></div>
+    </div>
+
+    <!-- WORKS TAB -->
+    <div class="tab-panel hidden" data-panel="works">
+      <div class="panel-head">
+        <div>
+          <h2>Portfolio Works</h2>
+          <p class="muted">Each work item renders inside its assigned Service page’s Selected Works grid.</p>
+        </div>
+        <div class="btn-row">
+          <button id="new-work-btn" class="btn-sm" type="button">+ Add Work</button>
+          <button id="save-works-btn" class="btn-primary" type="button">Publish Works ↗</button>
+        </div>
+      </div>
+      <div id="works-list" class="cards-stack"></div>
+    </div>
+
+    <!-- HOME & ABOUT TAB -->
+    <div class="tab-panel hidden" data-panel="site">
+      <div class="panel-head">
+        <div>
+          <h2>Home &amp; About Content</h2>
+          <p class="muted">Update your homepage headline, About &amp; Purpose copy, Bengal cat story, email, and Calendly link.</p>
+        </div>
+        <button id="save-site-btn" class="btn-primary" type="button">Publish Site Copy ↗</button>
+      </div>
+      <div id="site-editor" class="panel stack"></div>
+    </div>
+  </section>
+</main>
+
+<script src="/admin/admin.js"></script>
+</body>
+</html>

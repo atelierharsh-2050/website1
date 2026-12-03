@@ -1,0 +1,42 @@
+{
+  "brandName": "Harsh Atelier",
+  "domain": "https://harshatelier.com",
+  "gtmId": "GTM-MBF4JRNF",
+  "locationLabel": "Kolkata · Worldwide",
+  "email": "hello@harshatelier.com",
+  "calendlyUrl": "https://calendly.com/harsh-consultent/appoinment-for-shopify-store-",
+  "socials": [
+    { "label": "Instagram", "url": "https://www.instagram.com/harshatelier/?hl=en" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/company/harsh-atelier/" },
+    { "label": "Behance", "url": "https://www.behance.net/harshatelier" },
+    { "label": "Medium", "url": "https://medium.com/@harsh.consultent" }
+  ],
+  "home": {
+    "eyebrow": "Kolkata · Worldwide — Branding & D2C Studio",
+    "headline": "We turn craft-led products into recognizable <em>brands.</em>",
+    "subheadline": "Shopify design, ongoing store growth, and Meta advertising built for fashion and D2C brands.",
+    "ctaLabel": "Book a consultation",
+    "closingEyebrow": "Start a conversation",
+    "closingHeadline": "Have something good in the making? Let’s make it impossible to ignore.",
+    "closingBody": "Whether you are launching a Shopify store, maintaining an existing one, or scaling with Meta ads, let’s talk."
+  },
+  "about": {
+    "title": "Built in Kolkata. Designed for brands ready to <em>grow.</em>",
+    "lead": "Harsh Atelier is a branding and marketing studio for D2C brands. We help meaningful fashion, lifestyle, and craft-led products become strong, modern brands.",
+    "perspectiveTitle": "For us, luxury has never meant a label or fast fashion.",
+    "perspectiveParagraphs": [
+      "Real luxury lies in craftsmanship — in the hands that weave, embroider, and shape a product with patience and precision. A handcrafted piece carries a story, a region, and a tradition within it. At Harsh Atelier, we believe these stories deserve to be seen, understood, and valued by the right audience.",
+      "Across India, countless crafts carry generations of skill, culture, and meaning. The craftsmanship is exceptional, the materials are rare, and the process often takes days or weeks. Yet without clear branding and a modern presence, many creations remain invisible in the market. Harsh Atelier exists to help change that."
+    ],
+    "purposeTitle": "To help D2C brands grow with authenticity.",
+    "purposeParagraphs": [
+      "We transform meaningful products into strong brands through clear identity, Shopify design, digital presence, and thoughtful marketing — helping them reach the right people while representing Indian culture with authenticity."
+    ],
+    "emblemTitle": "A symbol of elegance, rarity, and character.",
+    "emblemImage": "/assets/welcome-cat.png",
+    "emblemParagraphs": [
+      "The Bengal cat is the symbol of Harsh Atelier. Its refined appearance, distinctive character, and remarkable presence reflect ideas of confidence, rarity, and exclusivity.",
+      "For a studio based in Kolkata, it is also a connection to Bengal and the cultural roots from which Harsh Atelier was built. We chose it as our emblem because the strongest brands, too, should have a distinct identity, a memorable presence, and a story that cannot be easily copied."
+    ]
+  }
+}

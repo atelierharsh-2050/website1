@@ -1,0 +1,59 @@
+[
+  {
+    "id": "shopify",
+    "slug": "shopify",
+    "order": 1,
+    "title": "Shopify Design & Development",
+    "shortDescription": "Complete Shopify stores designed from scratch—homepage, collections, product pages, and launch support.",
+    "lead": "A complete Shopify store, designed from scratch—built to reflect your identity, present your products clearly, and give customers a smooth shopping experience.",
+    "included": [
+      "Shopify store design and development",
+      "Homepage, collection, and product-page design",
+      "Store navigation and customer journey planning",
+      "Mobile-friendly design and theme customisation",
+      "Product, collection, and essential app setup",
+      "Store launch support"
+    ],
+    "ctaTitle": "Let’s build your Shopify storefront.",
+    "ctaEyebrow": "Ready to launch?"
+  },
+  {
+    "id": "maintenance",
+    "slug": "maintenance",
+    "order": 2,
+    "title": "Store Maintenance, SEO & Automations",
+    "shortDescription": "Ongoing store updates, seasonal campaigns, search visibility, app integrations, and customer automations.",
+    "lead": "Keep your store updated, optimised, and ready to sell—with regular visual updates, search visibility, app integrations, and automated customer journeys.",
+    "included": [
+      "Ongoing Shopify store maintenance",
+      "Homepage banner and visual updates",
+      "Seasonal homepage updates, sale pages, and offer pages",
+      "Campaign landing pages",
+      "App research, setup, and integration",
+      "Search engine optimisation",
+      "Email and customer automations",
+      "Store performance and usability improvements"
+    ],
+    "ctaTitle": "Keep your Shopify store fast, fresh, and converting.",
+    "ctaEyebrow": "Need ongoing support?"
+  },
+  {
+    "id": "meta-ads",
+    "slug": "meta-ads",
+    "order": 3,
+    "title": "Meta Ads & Growth Marketing",
+    "shortDescription": "Full Meta ads setup, pixel tracking, static & UGC creatives, retargeting, and sales-focused scaling.",
+    "lead": "We set up and manage the complete Meta ads system for your brand—bringing the right people to your Shopify store and turning traffic into sales.",
+    "included": [
+      "Meta ads account and pixel setup",
+      "Campaign strategy, setup, and audience targeting",
+      "Static image ad creatives",
+      "Connecting brands with suitable UGC creators",
+      "Retargeting campaigns",
+      "Campaign monitoring and optimisation",
+      "Sales-focused ad management and reporting"
+    ],
+    "ctaTitle": "Let’s turn ad spend into predictable sales.",
+    "ctaEyebrow": "Ready to scale?"
+  }
+]
